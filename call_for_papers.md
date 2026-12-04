@@ -3,79 +3,83 @@ layout: default
 title: Call for Papers
 permalink: /cfp/
 ---
-We are excited to announce the Call for Papers for the 27th International Workshop on Multi-Agent-Based Simulation (MABS 2026), a pivotal event that brings together leading researchers from Multi-Agent Systems (MAS) engineering and the social, economic, and organisational sciences.
+We are excited to announce the Call for Papers for the 28th International Workshop on Multi-Agent-Based Simulation (MABS 2027), a pivotal event that brings together leading researchers from Multi-Agent Systems (MAS) engineering and the social, economic, and organisational sciences.
 
-MABS 2026 is part of the [AAMAS 2026 conference](https://cyprusconferences.org/aamas2026/) taking place in Paphos, Cyprus from the 25th to the 29rd of May, 2026. The MABS workshop will be held on May 26, 2026.
+MABS 2027 is part of the [AAMAS 2027 conference](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) taking place in Hanoi, Vietnam from the 3rd to the 7th of May, 2027. The MABS workshop will be held on May 3, 2027.
 
-MABS 2026 continues its tradition of fostering cross-fertilisation and innovation in MAS engineering and complex social and sociotechnical systems modeling. The workshop encourages submissions in areas such as simulation methodology and tools, simulation of social and intelligent behaviour, diverse applications, and simulation analytics. 
+The collaboration between researchers in Multi-Agent Systems and experts in social, economic, and organisational sciences, fostered by the MABS workshop, is widely acknowledged as a catalyst for cross-disciplinary innovation. MABS 2027 continues its goal to bring together researchers interested in MAS with researchers focused on understanding and finding solutions to model complex social and sociotechnical systems, in areas such as economics, management, organisational and social sciences. In these areas, agent theories, metaphors, models, analysis, experimental designs, empirical studies, and methodological principles all converge into simulation as a way of (a) achieving explanations and predictions, (b) conducting exploration and testing of hypotheses, and (c) investigating better designs and systems.
 
-The MABS workshop has run alongside the main conference since AAMAS was first held in Bologna in 2002 and continues to attract a diverse and enthusiastic group of participants. 
+Aligning with the AAMAS topic on "Modelling and Simulation of Societies", MABS provides a venue for active discussion on early-stage research not yet ready for the main conference. The MABS workshop has run alongside the main conference since AAMAS was first held in Bologna in 2002 and continues to attract a diverse and enthusiastic group of participants.
 
 For the MABS workshop, we encourage submission of work that is in a less finished state than we would expect to see at the main conference. We particularly encourage the submission of work that has open questions which would be worthy of discussion at the workshop.
 
 **Quick Link to Submission Page**
 
-[MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/MABS)
+[MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS)
 
 ## Relevant topics
 The range of technical issues that MABS has dealt with, and continues to deal with, is quite diverse and extensive. Topics relevant to this workshop include, but are not limited to: 
 
-**Simulation methodologies and tools**
-  + Standards for MABS
-  + Methodologies and modeling formalism for MABS
-  + Methodologies to combine MABS with other modeling approaches
-  + Simulation languages, platforms and tools for MABS
-  + Digital twins as MABS platforms
-  + Large-scale and distributed MABS
+**Simulation methodology and tools**
+  + Standards, methodologies and languages for MABS
+  + Methodologies for combining MABS with other modelling approaches
+  + Platforms and tools for MABS
+  + Visualisation and analytic tools for MABS
+  + Interactive demonstrators
+  + Participatory approaches supported by MABS
+  + Tools for communicating and visualising simulation results
   + Scalability and robustness in MABS
-  + Future challenges in MABS
+  + Combination of digital twins and MABS
 
-**Simulation of Social and Intelligent behavior**
-  + Formal and agent models of social behavior
-  + Cognitive modeling and simulation
-  + Game theory and simulation
-  + Integration of LLMs and generative AI for agent behavior modeling
-  + Social structure, social networks and simulating organizations
-  + Simulating social complexity (e.g. structures and norms, social order, emergence of cooperation and coordinated action, self-organization, the micro-macro link)
+**Simulation of social and intelligent behaviour**
+  + Formal and agent models of social behaviour
+  + Cognitive modelling and simulation
+  + Game theory
+  + Social structure: social networks and simulating organisations
+  + Simulating social complexity (e.g. structures and norms, social order, emergence of cooperation and coordinated action, self-organisation, the micro-macro link)
 
-**Applications and Empirical Work**
-  + MABS for socio-ecological systems
-  + MABS for socio-technical systems
+**Applications**
+  + MABS in environmental and human behaviour modelling
   + Agent-based experimental economics
-  + Participatory and Human-in-the-Loop simulation
-  + MABS and games
-  + MABS and cloud computing
-  + Digital twin applications in MABS
-  + MABS in governance and policy-making
-  + Applications of generative AI in MABS ecosystems
+  + Human behaviour modelling
+  + MABS in games
+  + MABS in governance and policymaking
+  + MABS in training
 
-**Simulation Analytics**
-  + Visualization and analytic tools for MABS
-  + Experimental design for MABS
-  + Statistical and data analysis methods for MABS
-  + Data mining and machine learning methods for MABS
-  + LLM-assisted simulation analysis and interpretation
-  + AI-driven pattern recognition in simulation outcomes
+**Simulation analytics**
+  + Application of data analytics and machine learning methods (including AI and LLMs) to the analysis and interpretation of large-scale simulations
+  + Understanding the outcomes of large simulations
+  + Gaining operational insights from simulations
+
+**LLMs and AI agents in and for MABS**
+  + LLM-based agents within simulations
+  + AI agents supporting simulation design and execution
+  + Particular emphasis will be placed on demonstrated applications with concrete results, including working prototypes, empirical evaluations, and evidence of contributions to decision-making or policymaking
 
 
-**Workshop Format and Location.** MABS 2026 will be an in-person event in Paphos, Cyprus.  The workshop will feature an invited speaker/s, paper presentations, and a concluding panel discussion. The workshop duration and presentation times will be contingent on the number of submissions.
+## Student posters and demos
+In addition to regular papers, MABS 2027 will host a dedicated **poster and demo session**:
+  + **Student posters:** a separate call for student posters, aimed in particular at students and early-career researchers from universities in Vietnam and the region, will be accompanied by a poster competition.
+  + **Demos:** we welcome demonstrations of tools, models and applications relevant to MABS.
 
-**Audience and Scope.** MABS 2026 welcomes social scientists, policy-makers, AI, MAS, and simulation researchers and developers. It is an ideal platform for those engaged in modelling multi-agent systems and applying agent-based simulation in real-world scenarios.
+Details on how to submit posters and demos will be published soon.
 
-**Proceedings.** Post-proceedings will be reviewed further and published in the Springer LNAI series under "Multi-Agent-Based Simulation XXVII, 27th International Workshop, Paphos, May 2026, Revised Papers".
+**Workshop Format and Location.** MABS 2027 will be an in-person event in Hanoi, Vietnam. The workshop will open with an invited speaker, followed by paper presentations and a poster and demo session, and will conclude with a panel discussion. We expect 20-minute presentations followed by 5 minutes of Q&A; the final duration of presentations will depend on the number of accepted submissions.
 
-**Target audience.** The workshop will provide a forum for social scientists, policy-makers, and AI, MAS and simulation researchers and developers, to assess the current state of the art in the agent-based modeling and simulation of social and socio-technical systems, to identify where and discuss how existing approaches can be successfully applied, to learn about new approaches and explore future research challenges, and to exchange ideas and knowledge in an interdisciplinary environment.
+**Audience and Scope.** MABS 2027 welcomes social scientists, policy-makers, AI, MAS, and simulation researchers and developers. It is an ideal platform for those engaged in modelling multi-agent systems and applying agent-based simulation in real-world scenarios.
 
-The workshop will be of interest to researchers engaged in modeling and analyzing multi-agent systems, and those interested in applying agent-based simulation techniques to real-world problems. In addition, it will attract researchers committed to cross-cutting research that is complementary to more orthodox modeling approaches.
+**Proceedings.** Post-proceedings will be reviewed further and published in the Springer LNAI series under "Multi-Agent-Based Simulation XXVIII, 28th International Workshop, Hanoi, May 2027, Revised Papers".
+
+**Target audience.** The workshop will provide a forum for social scientists and AI, MAS and simulation researchers, (1) to assess the current state of the art in the simulation of social and sociotechnical systems, (2) to identify where and discuss how existing approaches can be successfully applied, (3) to learn about new approaches and explore research challenges, and (4) to exchange ideas and knowledge in an interdisciplinary environment. In addition, it will attract researchers committed to cross-cutting research complementary to more orthodox modelling approaches.
 
 MABS intends to be a place where researchers can exchange ideas about their work and we are looking forward to the community meeting once again in person.
 
 ## Submission guidelines
 Submissions are **limited to 12 pages including references** formatted according to the [Springer LNCS style](https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines){:target="_blank"} and must be electronically submitted before the submission deadline through the workshop conference system, which is available here:
 
-[MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/MABS)
+[MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS)
 
-All contributions will be peer-reviewed by at least two independent PC members. The evaluation criteria of contributions will be based on originality, quality, clarity, and its relevance to the workshop.
+All contributions will be peer-reviewed by two or three independent PC members. Only those deemed to be (1) relevant to the workshop's aims, (2) presenting original work, (3) of good quality and clarity, and (4) likely to stimulate discussion amongst participants will be accepted.
 
 Submission is **single-blind**, i.e., authors can include their names, affiliations, and other identifying information in the paper.
 
@@ -85,33 +89,26 @@ Submission is **single-blind**, i.e., authors can include their names, affiliati
 Following the tradition of the previous MABS workshops, we intend to publish the accepted papers, after a further reviewing process, in the [Springer Multi-Agent-Based Simulation book series, LNAI](https://link.springer.com/conference/mabs){:target="_blank"}.
 
 ## Important Dates
-~~Feb 4~~ Feb 11, 2026: Submission deadline (extended)
+Jan 15, 2027: Submission deadline
 
-Mar 20: Acceptance/rejection notifications
+Mar 1: Acceptance/rejection notifications
 
-Apr 8: Preliminary program and online article availability
+Mar 12: Deadline for revised contributions; preliminary program published
 
-May 26: Workshop event
+Mar 19: Online article availability; second call for student posters and demos
 
-Jun 30: Deadline for revised submissions
+May 3: Workshop event
 
-Jul-Sep: Preparation of Post-Proceedings for Springer LNAI
+Aug-Dec: Preparation of Post-Proceedings for Springer LNAI
 
 ## Submission Page
-[MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/MABS)
+[MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS)
 
 ## More information
-For more information or if you have queries relating to the workshop, please contact our 2026 MABS workshop Chairs:
+For more information or if you have queries relating to the workshop, please contact our 2027 MABS workshop Chairs:
 
-**Manon Prédhumeau**
+**Alexis Drogoul**
 
-**Jaime Simão Sichman**
+**Maria Hanini**
 
-**Samarth Swarup**
-
-You can reach the chairs by sending email to mabs2026workshop@gmail.com.
-
-
-
-
-
+You can reach the chairs by sending email to mabs2027@gmail.com.
