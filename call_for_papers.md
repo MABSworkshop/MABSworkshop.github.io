@@ -5,7 +5,7 @@ permalink: /cfp/
 ---
 We are excited to announce the Call for Papers for the 28th International Workshop on Multi-Agent-Based Simulation (MABS 2027), a pivotal event that brings together leading researchers from Multi-Agent Systems (MAS) engineering and the social, economic, and organisational sciences.
 
-MABS 2027 is part of the [AAMAS 2027 conference](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) taking place in Hanoi, Vietnam from the 3rd to the 7th of May, 2027. The MABS workshop will be held on May 3, 2027.
+MABS 2027 is part of the [AAMAS 2027 conference](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) taking place in Hanoi, Vietnam (at JW Marriott Hotel) from the 3rd to the 7th of May, 2027. The MABS workshop will be held on May 3, 2027.
 
 The collaboration between researchers in Multi-Agent Systems and experts in social, economic, and organisational sciences, fostered by the MABS workshop, is widely acknowledged as a catalyst for cross-disciplinary innovation. MABS 2027 continues its goal to bring together researchers interested in MAS with researchers focused on understanding and finding solutions to model complex social and sociotechnical systems, in areas such as economics, management, organisational and social sciences. In these areas, agent theories, metaphors, models, analysis, experimental designs, empirical studies, and methodological principles all converge into simulation as a way of (a) achieving explanations and predictions, (b) conducting exploration and testing of hypotheses, and (c) investigating better designs and systems.
 
