@@ -7,7 +7,7 @@ conference_url: https://warwick.ac.uk/fac/sci/dcs/aamas2027/
 workshop_date: "2027-05-03"
 venue: JW Marriott Hotel, Hanoi, Vietnam
 important_dates:
-  - date: "2027-01-15"
+  - date: "2027-01-24"
     label: Paper submission deadline
   - date: "2027-03-01"
     label: Acceptance or rejection notifications

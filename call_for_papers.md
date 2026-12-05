@@ -90,7 +90,7 @@ Submission is **single-blind**, i.e., authors can include their names, affiliati
 Following the tradition of the previous MABS workshops, we intend to publish the accepted papers, after a further reviewing process, in the [Springer Multi-Agent-Based Simulation book series, LNAI](https://link.springer.com/conference/mabs){:target="_blank"}.
 
 ## Important Dates
-Jan 15, 2027: Submission deadline
+Jan 24, 2027: Submission deadline
 
 Mar 1: Acceptance/rejection notifications
 
