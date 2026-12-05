@@ -1,6 +1,6 @@
 title: MABS 2027 - The 28th International Workshop on Multi-Agent-Based Simulation
 short_title: MABS 2027
-email: mabs2027@gmail.com
+email: mabs2027.workshop@gmail.com
 
 description: >-
   The 28th International Workshop on Multi-Agent-Based Simulation,
@@ -10,7 +10,7 @@ url: "https://mabsworkshop.github.io" # the base hostname & protocol for your si
 
 author:
   name: MABS2027
-  email: "mabs2027@gmail.com"
+  email: "mabs2027.workshop@gmail.com"
 
 header_pages:
    - call_for_papers.md
