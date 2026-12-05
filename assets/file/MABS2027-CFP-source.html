@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MABS 2027 — Call for Papers, Posters &amp; Demos</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 7mm 10mm;
+    }
+
+    :root {
+      --paper: #f5f7f2;
+      --surface: #fff;
+      --ink: #172a23;
+      --muted: #506159;
+      --line: #dce5dc;
+      --green: #165f49;
+      --night: #102721;
+      --lime: #dfff91;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 7.8pt/1.23 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: underline;
+      text-decoration-thickness: .6pt;
+      text-underline-offset: 1.5pt;
+    }
+
+    p {
+      margin: 0 0 4pt;
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      min-height: 105pt;
+      overflow: hidden;
+      padding: 12pt 16pt;
+      border-radius: 12pt;
+      background:
+        radial-gradient(ellipse at 86% 12%, #245044, transparent 70%),
+        var(--night);
+      color: var(--surface);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      margin-bottom: 5pt;
+      color: var(--lime);
+      font-size: 7pt;
+      font-weight: 700;
+      letter-spacing: 1pt;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 29pt;
+      font-weight: 800;
+      letter-spacing: -1.7pt;
+      line-height: 1;
+    }
+
+    .workshop-name {
+      max-width: 290pt;
+      margin: 4pt 0 5pt;
+      color: #d7e8df;
+      font-size: 11pt;
+      line-height: 1.2;
+    }
+
+    .event-meta {
+      margin: 0;
+      color: #e2eee7;
+      font-size: 8pt;
+    }
+
+    .hero-art {
+      position: absolute;
+      top: 0;
+      right: -9pt;
+      width: 47%;
+      height: 100%;
+      object-fit: contain;
+      opacity: .9;
+    }
+
+    .hero-label {
+      position: absolute;
+      right: 16pt;
+      bottom: 12pt;
+      z-index: 1;
+      padding: 5pt 8pt;
+      border-radius: 5pt;
+      background: var(--lime);
+      color: var(--night);
+      font-size: 8pt;
+      font-weight: 750;
+      line-height: 1.2;
+      text-align: center;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .intro {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 12pt;
+      margin: 6pt 0;
+    }
+
+    .intro p {
+      margin: 0;
+      font-size: 7.6pt;
+      line-height: 1.25;
+    }
+
+    .intro-note {
+      align-self: stretch;
+      padding: 6pt 8pt;
+      border-left: 2.5pt solid var(--green);
+      border-radius: 0 6pt 6pt 0;
+      background: #e8f1e9;
+      font-size: 8pt;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .intro-note strong {
+      color: var(--green);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      gap: 7pt;
+      margin: 6pt 0 4pt;
+      color: var(--ink);
+      font-size: 12pt;
+      font-weight: 760;
+      letter-spacing: -.3pt;
+      line-height: 1.15;
+    }
+
+    .section-heading::before {
+      width: 12pt;
+      height: 2.5pt;
+      border-radius: 2pt;
+      background: var(--green);
+      content: "";
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4pt 6pt;
+    }
+
+    .topic-card {
+      break-inside: avoid;
+      padding: 5pt 7pt;
+      border: .6pt solid var(--line);
+      border-radius: 6pt;
+      background: var(--surface);
+    }
+
+    .topic-title {
+      margin: 0 0 2pt;
+      color: var(--green);
+      font-size: 8.2pt;
+      font-weight: 750;
+      line-height: 1.2;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 11pt;
+    }
+
+    li {
+      margin: 0 0 1.2pt;
+    }
+
+    .submission-copy {
+      margin: 0 0 4pt;
+    }
+
+    .engagement {
+      padding: 5pt 8pt;
+      border-radius: 6pt;
+      background: var(--night);
+      color: var(--surface);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .engagement strong:first-child {
+      color: var(--lime);
+    }
+
+    .closing-copy {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8pt;
+      margin-top: 4pt;
+    }
+
+    .closing-copy p {
+      margin: 0;
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8pt;
+      margin-top: 5pt;
+      padding: 7pt 8pt;
+      border: .6pt solid var(--line);
+      border-radius: 8pt;
+      background: var(--surface);
+      break-inside: avoid;
+    }
+
+    .details h2 {
+      margin: 0 0 3pt;
+      color: var(--green);
+      font-size: 10pt;
+      font-weight: 750;
+    }
+
+    .dates {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .dates td {
+      padding: 1.8pt 0;
+      border-bottom: .5pt solid var(--line);
+      vertical-align: top;
+    }
+
+    .dates tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .dates td:first-child {
+      width: 58pt;
+      padding-right: 5pt;
+      color: var(--green);
+      font-weight: 750;
+      white-space: nowrap;
+    }
+
+    .committee-copy {
+      font-size: 7.1pt;
+      line-height: 1.22;
+    }
+
+    .committee-copy p {
+      margin-bottom: 3pt;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8pt;
+      margin-top: 5pt;
+      padding-top: 4pt;
+      border-top: .6pt solid var(--line);
+      color: var(--muted);
+      font-size: 7.2pt;
+    }
+
+    .footer img {
+      width: 48pt;
+      height: auto;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Co-located with AAMAS 2027</p>
+      <h1>MABS 2027</h1>
+      <p class="workshop-name">28th International Workshop on Multi-Agent-Based Simulation</p>
+      <p class="event-meta">May 3, 2027 &nbsp;·&nbsp; JW Marriott Hotel, Hanoi, Vietnam</p>
+    </div>
+    <img class="hero-art" src="../img/agent-network.svg" alt="">
+    <div class="hero-label">Call for Papers,<br>Posters &amp; Demos</div>
+  </header>
+
+  <section class="intro" aria-label="About MABS">
+    <p>The collaboration between researchers in Multi-Agent Systems (MAS) and experts in social, economic, and organisational sciences has long been a catalyst for cross-disciplinary innovation. MABS brings together researchers modelling complex social and sociotechnical systems, where agent theories, empirical studies, experimental designs, and methodological principles meet in simulation: to explain and predict, explore and test hypotheses, and investigate better systems.</p>
+    <p class="intro-note"><strong>Early-stage work welcome.</strong> Aligned with the AAMAS topic <i>Modelling and Simulation of Societies</i>, MABS is a forum for open questions, interdisciplinary exchange, and research not yet ready for the main conference.</p>
+  </section>
+
+  <h2 class="section-heading">Topics</h2>
+  <section class="topics" aria-label="Workshop topics">
+    <article class="topic-card">
+      <h3 class="topic-title">A. Simulation methodology and tools</h3>
+      <ul>
+        <li>Standards, methodologies and languages for MABS</li>
+        <li>Combining MABS with other modelling approaches</li>
+        <li>Platforms, visualisation and analytic tools</li>
+        <li>Interactive demonstrators and participatory approaches</li>
+        <li>Communicating results; scalability and robustness</li>
+        <li>Digital twins combined with MABS</li>
+      </ul>
+    </article>
+    <article class="topic-card">
+      <h3 class="topic-title">B. Simulation of social and intelligent behaviour</h3>
+      <ul>
+        <li>Formal and agent models; cognitive modelling; game theory</li>
+        <li>Social networks and organisations</li>
+        <li>Social complexity: norms, social order, cooperation, self-organisation, the micro-macro link</li>
+      </ul>
+    </article>
+    <article class="topic-card">
+      <h3 class="topic-title">C. Applications</h3>
+      <ul>
+        <li>Environmental and human behaviour modelling</li>
+        <li>Agent-based experimental economics</li>
+        <li>MABS in games, governance, policymaking and training</li>
+      </ul>
+    </article>
+    <article class="topic-card">
+      <h3 class="topic-title">D. Simulation analytics</h3>
+      <ul>
+        <li>Data analytics, machine learning, AI and LLMs for analysing large-scale simulations and gaining operational insights</li>
+      </ul>
+    </article>
+    <article class="topic-card">
+      <h3 class="topic-title">E. LLMs and AI agents in and for MABS</h3>
+      <ul>
+        <li>LLM-based agents in simulations; AI agents for simulation design and execution</li>
+        <li>Demonstrated results: working prototypes, empirical evaluations, and decision- or policymaking contributions</li>
+      </ul>
+    </article>
+  </section>
+
+  <h2 class="section-heading">Submissions &amp; workshop</h2>
+  <p class="submission-copy"><strong>Full papers:</strong> Up to 12 pages including references, in <a href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines">Springer LNCS format</a>. Submit via <a href="https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS">OpenReview</a>. Single-blind peer review by two or three PC members, assessing relevance, originality, quality, clarity, and potential to stimulate discussion. Supplementary material may follow the 12-page paper in the same PDF.</p>
+  <div class="engagement"><strong>Student posters &amp; demos:</strong> A dedicated session and student poster competition welcomes students and early-career researchers, especially from Vietnam and the region. We also invite demos of MABS-related tools, models, and applications. Details will be announced on the workshop website.</div>
+  <div class="closing-copy">
+    <p><strong>Format:</strong> One-day, in-person workshop with an invited keynote, paper presentations (20 min + 5 min Q&amp;A), posters, demos, and a closing panel.<br><strong>Audience:</strong> Social scientists, AI and MAS researchers, and simulation researchers working across social and sociotechnical systems.</p>
+    <p><strong>Publication:</strong> Revised papers undergo a second review for Springer LNAI post-proceedings: <i>Multi-Agent-Based Simulation XXVIII, 28th International Workshop, Hanoi, May 2027, Revised Papers</i>.</p>
+  </div>
+
+  <section class="details" aria-label="Dates and organisation">
+    <div>
+      <h2>Important dates</h2>
+      <table class="dates">
+        <tr><td>Jan 15</td><td>Paper submission deadline</td></tr>
+        <tr><td>Mar 1</td><td>Acceptance / rejection notification</td></tr>
+        <tr><td>Mar 12</td><td>Revised papers due; preliminary program</td></tr>
+        <tr><td>Mar 19</td><td>Articles online; second poster &amp; demo call</td></tr>
+        <tr><td>May 3</td><td>MABS 2027 workshop</td></tr>
+        <tr><td>Aug–Dec</td><td>Springer LNAI post-proceedings preparation</td></tr>
+      </table>
+    </div>
+    <div class="committee-copy">
+      <h2>Organisation</h2>
+      <p><strong>Chairs</strong><br>Alexis Drogoul — IRD / Thuyloi University, UMMISCO and ACROSS Labs, France &amp; Vietnam<br>Maria Hanini — Imperial College London, UK</p>
+      <p><strong>Steering Committee</strong><br>Paul Davidsson · Emma Norling · Manon Prédhumeau · Jaime Simão Sichman · Samarth Swarup · Harko Verhagen</p>
+      <p><strong>Local Organising Committee</strong><br>Arthur Brugière · Dang Thai Son · Ngo Quang Minh<br>IRD/TLU, ACROSS Laboratory, Vietnam</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span><strong>More information:</strong> <a href="https://mabsworkshop.github.io">mabsworkshop.github.io</a> &nbsp;·&nbsp; <a href="mailto:mabs2027@gmail.com">mabs2027@gmail.com</a></span>
+    <img src="../img/lnai-logo.png" alt="Springer Lecture Notes in Artificial Intelligence">
+  </footer>
+</body>
+</html>
