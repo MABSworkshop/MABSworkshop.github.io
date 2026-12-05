@@ -17,6 +17,8 @@ For the MABS workshop, we encourage submission of work that is in a less finishe
 
 [MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS)
 
+**Download the Call for Papers:** [PDF version](/assets/file/MABS2027-CFP.pdf){:target="_blank"}
+
 ## Relevant topics
 The range of technical issues that MABS has dealt with, and continues to deal with, is quite diverse and extensive. Topics relevant to this workshop include, but are not limited to: 
 
