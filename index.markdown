@@ -20,6 +20,6 @@ MABS 2027 continues its tradition of fostering cross-fertilisation and innovatio
 
 
 ## Program chairs
-Alexis Drogoul (IRD, Vietnam)
+Alexis Drogoul (IRD / Thuyloi University, UMMISCO and ACROSS Labs, France & Vietnam)
 
 Maria Hanini (Imperial College London, UK)
