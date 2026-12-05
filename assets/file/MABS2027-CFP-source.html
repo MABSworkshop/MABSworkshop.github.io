@@ -7,7 +7,7 @@
   <style>
     @page {
       size: A4;
-      margin: 7mm 10mm;
+      margin: 0;
     }
 
     :root {
@@ -29,7 +29,7 @@
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font: 7.8pt/1.23 "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font: 8.5pt/1.36 "Helvetica Neue", Helvetica, Arial, sans-serif;
     }
 
     a {
@@ -43,14 +43,27 @@
       margin: 0 0 4pt;
     }
 
+    .page > * {
+      flex-shrink: 0;
+    }
+
+    .page {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 297mm;
+      padding: 9mm 12mm 8mm;
+      overflow: hidden;
+    }
+
     .hero {
       position: relative;
       display: grid;
       grid-template-columns: 1.2fr .8fr;
       align-items: center;
-      min-height: 105pt;
+      min-height: 96pt;
       overflow: hidden;
-      padding: 12pt 16pt;
+      padding: 14pt 20pt;
       border-radius: 12pt;
       background:
         radial-gradient(ellipse at 86% 12%, #245044, transparent 70%),
@@ -68,7 +81,7 @@
     .eyebrow {
       margin-bottom: 5pt;
       color: var(--lime);
-      font-size: 7pt;
+      font-size: 8pt;
       font-weight: 700;
       letter-spacing: 1pt;
       text-transform: uppercase;
@@ -76,24 +89,24 @@
 
     h1 {
       margin: 0;
-      font-size: 29pt;
+      font-size: 32pt;
       font-weight: 800;
       letter-spacing: -1.7pt;
       line-height: 1;
     }
 
     .workshop-name {
-      max-width: 290pt;
-      margin: 4pt 0 5pt;
+      max-width: 300pt;
+      margin: 6pt 0 7pt;
       color: #d7e8df;
-      font-size: 11pt;
-      line-height: 1.2;
+      font-size: 13pt;
+      line-height: 1.25;
     }
 
     .event-meta {
       margin: 0;
       color: #e2eee7;
-      font-size: 8pt;
+      font-size: 9.5pt;
     }
 
     .hero-art {
@@ -108,14 +121,14 @@
 
     .hero-label {
       position: absolute;
-      right: 16pt;
-      bottom: 12pt;
+      right: 20pt;
+      bottom: 16pt;
       z-index: 1;
-      padding: 5pt 8pt;
+      padding: 6pt 10pt;
       border-radius: 5pt;
       background: var(--lime);
       color: var(--night);
-      font-size: 8pt;
+      font-size: 9.5pt;
       font-weight: 750;
       line-height: 1.2;
       text-align: center;
@@ -125,24 +138,24 @@
 
     .intro {
       display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 12pt;
-      margin: 6pt 0;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 14pt;
+      margin: 0;
     }
 
     .intro p {
       margin: 0;
-      font-size: 7.6pt;
-      line-height: 1.25;
+      font-size: 8.5pt;
+      line-height: 1.38;
     }
 
     .intro-note {
       align-self: stretch;
-      padding: 6pt 8pt;
+      padding: 8pt 11pt;
       border-left: 2.5pt solid var(--green);
       border-radius: 0 6pt 6pt 0;
       background: #e8f1e9;
-      font-size: 8pt;
+      font-size: 8.5pt;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
@@ -155,9 +168,9 @@
       display: flex;
       align-items: baseline;
       gap: 7pt;
-      margin: 6pt 0 4pt;
+      margin: 0 0 7pt;
       color: var(--ink);
-      font-size: 12pt;
+      font-size: 14pt;
       font-weight: 760;
       letter-spacing: -.3pt;
       line-height: 1.15;
@@ -174,40 +187,44 @@
     .topics {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 4pt 6pt;
+      gap: 6pt 9pt;
     }
 
     .topic-card {
       break-inside: avoid;
-      padding: 5pt 7pt;
+      padding: 6pt 10pt;
       border: .6pt solid var(--line);
       border-radius: 6pt;
       background: var(--surface);
     }
 
+    .topic-card.wide {
+      grid-column: span 2;
+    }
+
     .topic-title {
-      margin: 0 0 2pt;
+      margin: 0 0 3pt;
       color: var(--green);
-      font-size: 8.2pt;
+      font-size: 9.3pt;
       font-weight: 750;
       line-height: 1.2;
     }
 
     ul {
       margin: 0;
-      padding-left: 11pt;
+      padding-left: 12pt;
     }
 
     li {
-      margin: 0 0 1.2pt;
+      margin: 0 0 .8pt;
     }
 
     .submission-copy {
-      margin: 0 0 4pt;
+      margin: 0 0 7pt;
     }
 
     .engagement {
-      padding: 5pt 8pt;
+      padding: 8pt 11pt;
       border-radius: 6pt;
       background: var(--night);
       color: var(--surface);
@@ -222,8 +239,8 @@
     .closing-copy {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8pt;
-      margin-top: 4pt;
+      gap: 14pt;
+      margin-top: 7pt;
     }
 
     .closing-copy p {
@@ -233,9 +250,9 @@
     .details {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8pt;
-      margin-top: 5pt;
-      padding: 7pt 8pt;
+      gap: 16pt;
+      margin-top: 0;
+      padding: 9pt 13pt;
       border: .6pt solid var(--line);
       border-radius: 8pt;
       background: var(--surface);
@@ -243,9 +260,9 @@
     }
 
     .details h2 {
-      margin: 0 0 3pt;
+      margin: 0 0 5pt;
       color: var(--green);
-      font-size: 10pt;
+      font-size: 12pt;
       font-weight: 750;
     }
 
@@ -255,7 +272,7 @@
     }
 
     .dates td {
-      padding: 1.8pt 0;
+      padding: 2.4pt 0;
       border-bottom: .5pt solid var(--line);
       vertical-align: top;
     }
@@ -265,7 +282,7 @@
     }
 
     .dates td:first-child {
-      width: 58pt;
+      width: 62pt;
       padding-right: 5pt;
       color: var(--green);
       font-weight: 750;
@@ -273,12 +290,12 @@
     }
 
     .committee-copy {
-      font-size: 7.1pt;
-      line-height: 1.22;
+      font-size: 8.3pt;
+      line-height: 1.35;
     }
 
     .committee-copy p {
-      margin-bottom: 3pt;
+      margin-bottom: 5pt;
     }
 
     .footer {
@@ -286,21 +303,22 @@
       align-items: center;
       justify-content: space-between;
       gap: 8pt;
-      margin-top: 5pt;
-      padding-top: 4pt;
+      margin-top: 0;
+      padding-top: 7pt;
       border-top: .6pt solid var(--line);
       color: var(--muted);
-      font-size: 7.2pt;
+      font-size: 8.6pt;
     }
 
     .footer img {
-      width: 48pt;
+      width: 60pt;
       height: auto;
       object-fit: contain;
     }
   </style>
 </head>
 <body>
+ <div class="page">
   <header class="hero">
     <div class="hero-copy">
       <p class="eyebrow">Co-located with AAMAS 2027</p>
@@ -313,10 +331,11 @@
   </header>
 
   <section class="intro" aria-label="About MABS">
-    <p>The collaboration between researchers in Multi-Agent Systems (MAS) and experts in social, economic, and organisational sciences has long been a catalyst for cross-disciplinary innovation. MABS brings together researchers modelling complex social and sociotechnical systems, where agent theories, empirical studies, experimental designs, and methodological principles meet in simulation: to explain and predict, explore and test hypotheses, and investigate better systems.</p>
-    <p class="intro-note"><strong>Early-stage work welcome.</strong> Aligned with the AAMAS topic <i>Modelling and Simulation of Societies</i>, MABS is a forum for open questions, interdisciplinary exchange, and research not yet ready for the main conference.</p>
+    <p>Since 1998, MABS has brought together researchers in Multi-Agent Systems and experts in the social, economic, and organisational sciences. Agent theories, empirical studies, and methodological principles converge in simulation to explain and predict, explore and test hypotheses, and design better social and sociotechnical systems.</p>
+    <p class="intro-note"><strong>Early-stage work welcome.</strong> Aligned with the AAMAS topic <i>Modelling and Simulation of Societies</i>, we welcome open questions and work not yet ready for the main conference.</p>
   </section>
 
+  <div>
   <h2 class="section-heading">Topics</h2>
   <section class="topics" aria-label="Workshop topics">
     <article class="topic-card">
@@ -333,7 +352,7 @@
     <article class="topic-card">
       <h3 class="topic-title">B. Simulation of social and intelligent behaviour</h3>
       <ul>
-        <li>Formal and agent models; cognitive modelling; game theory</li>
+        <li>Formal, agent and cognitive models; game theory</li>
         <li>Social networks and organisations</li>
         <li>Social complexity: norms, social order, cooperation, self-organisation, the micro-macro link</li>
       </ul>
@@ -352,7 +371,7 @@
         <li>Data analytics, machine learning, AI and LLMs for analysing large-scale simulations and gaining operational insights</li>
       </ul>
     </article>
-    <article class="topic-card">
+    <article class="topic-card wide">
       <h3 class="topic-title">E. LLMs and AI agents in and for MABS</h3>
       <ul>
         <li>LLM-based agents in simulations; AI agents for simulation design and execution</li>
@@ -360,13 +379,16 @@
       </ul>
     </article>
   </section>
+  </div>
 
+  <div>
   <h2 class="section-heading">Submissions &amp; workshop</h2>
-  <p class="submission-copy"><strong>Full papers:</strong> Up to 12 pages including references, in <a href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines">Springer LNCS format</a>. Submit via <a href="https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS">OpenReview</a>. Single-blind peer review by two or three PC members, assessing relevance, originality, quality, clarity, and potential to stimulate discussion. Supplementary material may follow the 12-page paper in the same PDF.</p>
-  <div class="engagement"><strong>Student posters &amp; demos:</strong> A dedicated session and student poster competition welcomes students and early-career researchers, especially from Vietnam and the region. We also invite demos of MABS-related tools, models, and applications. Details will be announced on the workshop website.</div>
+  <p class="submission-copy"><strong>Full papers:</strong> Up to 12 pages including references, in <a href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines">Springer LNCS format</a>. Submit via <a href="https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS">OpenReview</a>. Single-blind review by two or three PC members. Supplementary material may follow in the same PDF.</p>
+  <div class="engagement"><strong>Student posters &amp; demos:</strong> A dedicated session and poster competition for students and early-career researchers, plus demos of MABS tools, models, and applications.</div>
   <div class="closing-copy">
-    <p><strong>Format:</strong> One-day, in-person workshop with an invited keynote, paper presentations (20 min + 5 min Q&amp;A), posters, demos, and a closing panel.<br><strong>Audience:</strong> Social scientists, AI and MAS researchers, and simulation researchers working across social and sociotechnical systems.</p>
-    <p><strong>Publication:</strong> Revised papers undergo a second review for Springer LNAI post-proceedings: <i>Multi-Agent-Based Simulation XXVIII, 28th International Workshop, Hanoi, May 2027, Revised Papers</i>.</p>
+    <p><strong>Format:</strong> One-day, in-person workshop: invited keynote, paper sessions, posters, demos, and a closing panel.</p>
+    <p><strong>Publication:</strong> Revised papers are reviewed again for the Springer LNAI post-proceedings <i>Multi-Agent-Based Simulation XXVIII</i>.</p>
+  </div>
   </div>
 
   <section class="details" aria-label="Dates and organisation">
@@ -393,5 +415,6 @@
     <span><strong>More information:</strong> <a href="https://mabsworkshop.github.io">mabsworkshop.github.io</a> &nbsp;·&nbsp; <a href="mailto:mabs2027@gmail.com">mabs2027@gmail.com</a></span>
     <img src="../img/lnai-logo.png" alt="Springer Lecture Notes in Artificial Intelligence">
   </footer>
+ </div>
 </body>
 </html>
