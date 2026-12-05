@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#c6efdc" opacity=".37"/>
+    </pattern>
+    <radialGradient id="halo">
+      <stop stop-color="#b1fb9d" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#8bddbe" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#7bddba"/>
+      <stop offset="1" stop-color="#dcff93"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="496" height="336" rx="20" fill="#102721" fill-opacity=".26" stroke="#9cd5bd" stroke-opacity=".33"/>
+  <rect x="33" y="32" width="454" height="296" fill="url(#grid)" opacity=".55"/>
+  <ellipse cx="273" cy="169" rx="181" ry="155" fill="url(#halo)"/>
+  <g fill="none" stroke="#94c7b1" stroke-opacity=".28">
+    <circle cx="269" cy="179" r="79"/>
+    <circle cx="269" cy="179" r="115" stroke-dasharray="3 7"/>
+    <ellipse cx="267" cy="179" rx="201" ry="79" transform="rotate(-23 267 179)"/>
+    <path d="M48 179H472M269 40V320" stroke-dasharray="2 7"/>
+    <path d="M42 57V42h15m421 15V42h-15M42 303v15h15m421-15v15h-15"/>
+  </g>
+  <g fill="none" stroke="url(#edge)" stroke-linejoin="round">
+    <path d="M73 221l42-84 51 24-21-76 75 28 54-57 67 62 73-43 35 90-57 29 59 59-100 31-56-26-52 47-65-57-61 25-42-34Z" opacity=".54"/>
+    <path d="M73 221l93-60 12 87 48-45-6-90 49 66 72-61-25 91 76-15-41 90-35-75-21 49-26-79-43 24-48 45 65 57m-128-168 30-52m21 76 54-48m49 66 47 30m25-91 51 76 22-119m-140-19-5 123m-43 24 17 102m52-47 97-64" opacity=".76"/>
+    <path d="M166 161l60 42 43-24 47 30 25-91m-121-5 49 66 26 79" stroke-width="1.6"/>
+  </g>
+  <g fill="#88d6bb">
+    <circle cx="73" cy="221" r="3"/><circle cx="115" cy="137" r="4"/>
+    <circle cx="145" cy="85" r="3"/><circle cx="117" cy="273" r="4"/>
+    <circle cx="274" cy="56" r="4"/><circle cx="414" cy="75" r="4"/>
+    <circle cx="392" cy="194" r="5"/><circle cx="449" cy="165" r="3"/>
+    <circle cx="451" cy="253" r="4"/><circle cx="351" cy="284" r="4"/>
+    <circle cx="243" cy="305" r="3"/>
+  </g>
+  <g fill="#dfff91" stroke="#1b4337" stroke-width="2">
+    <circle cx="166" cy="161" r="5"/><circle cx="178" cy="248" r="6"/>
+    <circle cx="220" cy="113" r="7"/><circle cx="226" cy="203" r="5"/>
+    <circle cx="341" cy="118" r="7"/><circle cx="316" cy="209" r="6"/>
+    <circle cx="295" cy="258" r="5"/><circle cx="269" cy="179" r="9"/>
+  </g>
+  <circle cx="269" cy="179" r="15" fill="none" stroke="#dfff91" stroke-opacity=".7"/>
+</svg>

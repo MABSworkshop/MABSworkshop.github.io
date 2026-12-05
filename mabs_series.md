@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: MABS Series
 permalink: /mabs_series/
 ---

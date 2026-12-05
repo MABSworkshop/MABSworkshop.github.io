@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{% assign deadline = page.important_dates | first %}
+<section class="workshop-hero" aria-labelledby="workshop-title">
+  <div class="workshop-hero-main">
+    <div>
+      <p class="eyebrow">Co-located with <a href="{{ page.conference_url | escape }}">AAMAS 2027</a></p>
+      <h1 id="workshop-title">{{ site.short_title | escape }}</h1>
+      <p class="workshop-subtitle">{{ page.workshop_name | escape }}</p>
+      <div class="action-row">
+        <a class="action-link action-primary" href="{{ '/cfp/' | relative_url }}">Call for Papers <span aria-hidden="true">&rarr;</span></a>
+        <a class="action-link action-secondary" href="{{ '/assets/file/MABS2027-CFP.pdf' | relative_url }}">Download CFP (PDF)</a>
+      </div>
+    </div>
+    <img class="workshop-art" src="{{ '/assets/img/agent-network.svg' | relative_url }}" alt="" width="520" height="360">
+  </div>
+
+  <dl class="workshop-facts">
+    <div>
+      <dt>Workshop date</dt>
+      <dd><time datetime="{{ page.workshop_date }}">{{ page.workshop_date | date: "%B %-d, %Y" }}</time></dd>
+    </div>
+    <div>
+      <dt>Venue</dt>
+      <dd>{{ page.venue | escape }}</dd>
+    </div>
+    <div>
+      <dt>{{ deadline.label | escape }}</dt>
+      <dd><time datetime="{{ deadline.date }}">{{ deadline.date | date: "%B %-d, %Y" }}</time></dd>
+    </div>
+  </dl>
+</section>
+
+<div class="workshop-overview">
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <section class="dates-card" aria-labelledby="important-dates-2027">
+    <h2 id="important-dates-2027">Important Dates (2027)</h2>
+    <ul class="date-list">
+      {% for milestone in page.important_dates %}
+        <li>
+          {% if milestone.date %}
+            <time class="date-label" datetime="{{ milestone.date }}">{{ milestone.date | date: "%b %-d" }}</time>
+          {% else %}
+            <span class="date-label">{{ milestone.period | escape }}</span>
+          {% endif %}
+          <span>{{ milestone.label | escape }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>

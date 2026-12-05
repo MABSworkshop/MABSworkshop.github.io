@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: Call for Papers
 permalink: /cfp/
 ---
@@ -7,17 +7,16 @@ We are excited to announce the Call for Papers for the 28th International Worksh
 
 MABS 2027 is part of the [AAMAS 2027 conference](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) taking place in Hanoi, Vietnam (at JW Marriott Hotel) from the 3rd to the 7th of May, 2027. The MABS workshop will be held on May 3, 2027.
 
+<div class="action-row">
+  <a class="action-link action-primary" href="https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS">OpenReview submissions <span aria-hidden="true">&rarr;</span></a>
+  <a class="action-link action-secondary" href="{{ '/assets/file/MABS2027-CFP.pdf' | relative_url }}" target="_blank" rel="noopener">Download CFP (PDF)</a>
+</div>
+
 The collaboration between researchers in Multi-Agent Systems and experts in social, economic, and organisational sciences, fostered by the MABS workshop, is widely acknowledged as a catalyst for cross-disciplinary innovation. MABS 2027 continues its goal to bring together researchers interested in MAS with researchers focused on understanding and finding solutions to model complex social and sociotechnical systems, in areas such as economics, management, organisational and social sciences. In these areas, agent theories, metaphors, models, analysis, experimental designs, empirical studies, and methodological principles all converge into simulation as a way of (a) achieving explanations and predictions, (b) conducting exploration and testing of hypotheses, and (c) investigating better designs and systems.
 
 Aligning with the AAMAS topic on "Modelling and Simulation of Societies", MABS provides a venue for active discussion on early-stage research not yet ready for the main conference. The MABS workshop has run alongside the main conference since AAMAS was first held in Bologna in 2002 and continues to attract a diverse and enthusiastic group of participants.
 
 For the MABS workshop, we encourage submission of work that is in a less finished state than we would expect to see at the main conference. We particularly encourage the submission of work that has open questions which would be worthy of discussion at the workshop.
-
-**Quick Link to Submission Page**
-
-[MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS)
-
-**Download the Call for Papers:** [PDF version](/assets/file/MABS2027-CFP.pdf){:target="_blank"}
 
 ## Relevant topics
 The range of technical issues that MABS has dealt with, and continues to deal with, is quite diverse and extensive. Topics relevant to this workshop include, but are not limited to: 

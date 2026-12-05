@@ -1,7 +1,10 @@
 title: MABS 2027 - The 28th International Workshop on Multi-Agent-Based Simulation
+short_title: MABS 2027
 email: mabs2027@gmail.com
 
-description: >- # this means to ignore newlines until "baseurl:"
+description: >-
+  The 28th International Workshop on Multi-Agent-Based Simulation,
+  co-located with AAMAS 2027 in Hanoi, Vietnam.
 # baseurl: "/" # the subpath of your site, e.g. /blog
 url: "https://mabsworkshop.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 

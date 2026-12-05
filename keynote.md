@@ -1,10 +1,10 @@
 ---
-layout: default
+layout: page
 title: Keynote
 permalink: /keynote/
 ---
 
-### Keynote Talk
+## Keynote Talk
 
 The MABS 2027 workshop will open with an invited talk by a speaker with recognised work in the MABS area.
 
