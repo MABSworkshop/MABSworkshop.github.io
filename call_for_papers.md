@@ -107,10 +107,4 @@ Aug-Dec: Preparation of Post-Proceedings for Springer LNAI
 [MABS OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/MABS)
 
 ## More information
-For more information or if you have queries relating to the workshop, please contact our 2027 MABS workshop Chairs:
-
-**Alexis Drogoul**
-
-**Maria Hanini**
-
-You can reach the chairs by sending email to mabs2027@gmail.com.
+For more information or if you have queries relating to the workshop, please send email to mabs2027@gmail.com.
