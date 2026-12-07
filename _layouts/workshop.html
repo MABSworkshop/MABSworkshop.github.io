@@ -2,21 +2,37 @@
 layout: default
 ---
 {% assign deadline = page.important_dates | first %}
-<section class="workshop-hero" aria-labelledby="workshop-title">
-  <div class="workshop-hero-main">
-    <div>
-      <p class="eyebrow">Co-located with <a href="{{ page.conference_url | escape }}">AAMAS 2027</a></p>
-      <h1 id="workshop-title">{{ site.short_title | escape }}</h1>
-      <p class="workshop-subtitle">{{ page.workshop_name | escape }}</p>
-      <div class="action-row">
-        <a class="action-link action-primary" href="{{ '/cfp/' | relative_url }}">Call for Papers <span aria-hidden="true">&rarr;</span></a>
-        <a class="action-link action-secondary" href="{{ '/assets/file/MABS2027-CFP.pdf' | relative_url }}">Download CFP (PDF)</a>
-      </div>
+<section class="cover" aria-labelledby="workshop-title">
+  <div class="cover-text">
+    <h1 id="workshop-title">{{ site.short_title | escape }}</h1>
+    <p class="cover-subtitle">{{ page.workshop_name | escape }}</p>
+    <div class="action-row">
+      <a class="action-link action-primary" href="{{ '/cfp/' | relative_url }}">Call for Papers <span aria-hidden="true">&rarr;</span></a>
+      <a class="action-link action-secondary" href="{{ '/assets/file/MABS2027-CFP.pdf' | relative_url }}">Download CFP (PDF)</a>
     </div>
-    <img class="workshop-art" src="{{ '/assets/img/agent-network.svg' | relative_url }}" alt="" width="520" height="360">
+    <span class="dot-field" aria-hidden="true"></span>
   </div>
 
-  <dl class="workshop-facts">
+  <figure class="plate cover-plate">
+    <img src="{{ '/assets/img/agent-network.svg' | relative_url }}" alt="" width="520" height="360">
+    {%- comment -%} The stamp signs the plate. Its ring repeats the short title, so it is hidden from assistive tech. {%- endcomment -%}
+    <div class="stamp" aria-hidden="true">
+      <svg viewBox="0 0 136 136">
+        <defs>
+          <path id="stamp-ring-path" d="M68 68m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/>
+        </defs>
+        <g class="stamp-ring">
+          <text><textPath href="#stamp-ring-path" textLength="322" lengthAdjust="spacing">{{ site.short_title | escape }} &#183; {{ site.short_title | escape }} &#183; {{ site.short_title | escape }} &#183;</textPath></text>
+        </g>
+        <path d="M54 76.5 68 56.5l14 20H54Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="68" cy="56.5" r="4.25" fill="currentColor"/>
+        <circle cx="54" cy="76.5" r="3.5" fill="currentColor"/>
+        <circle cx="82" cy="76.5" r="3.5" fill="currentColor"/>
+      </svg>
+    </div>
+  </figure>
+
+  <dl class="credits">
     <div>
       <dt>Workshop date</dt>
       <dd><time datetime="{{ page.workshop_date }}">{{ page.workshop_date | date: "%B %-d, %Y" }}</time></dd>
@@ -25,23 +41,27 @@ layout: default
       <dt>Venue</dt>
       <dd>{{ page.venue | escape }}</dd>
     </div>
-    <div>
+    <div class="credit-deadline">
       <dt>{{ deadline.label | escape }}</dt>
       <dd><time datetime="{{ deadline.date }}">{{ deadline.date | date: "%B %-d, %Y" }}</time></dd>
+    </div>
+    <div>
+      <dt>Co-located with</dt>
+      <dd><a href="{{ page.conference_url | escape }}">AAMAS 2027</a></dd>
     </div>
   </dl>
 </section>
 
-<div class="workshop-overview">
+<div class="overview">
   <div class="prose">
     {{ content }}
   </div>
 
-  <section class="dates-card" aria-labelledby="important-dates-2027">
+  <section class="dates" aria-labelledby="important-dates-2027">
     <h2 id="important-dates-2027">Important Dates (2027)</h2>
     <ul class="date-list">
       {% for milestone in page.important_dates %}
-        <li>
+        <li{% if forloop.first %} class="is-deadline"{% endif %}>
           {% if milestone.date %}
             <time class="date-label" datetime="{{ milestone.date }}">{{ milestone.date | date: "%b %-d" }}</time>
           {% else %}

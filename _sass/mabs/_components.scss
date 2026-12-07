@@ -1,0 +1,323 @@
+// MABS site — shared components: shell, bar, registration marks, buttons,
+// labels, stamp, footer.
+
+// ---------------------------------------------------------------------------
+// Registration marks: a hairline cross at each corner of the element.
+// Use on the one figure or header a page registers, never on every box.
+// ---------------------------------------------------------------------------
+@mixin registration-marks($color: var(--ink), $rule-bottom: false) {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: calc(-1 * var(--mark-arm));
+    right: calc(-1 * var(--mark-arm));
+    bottom: calc(-1 * var(--mark-arm));
+    left: calc(-1 * var(--mark-arm));
+    pointer-events: none;
+    background:
+      linear-gradient($color, $color) 0 var(--mark-arm) / calc(2 * var(--mark-arm) + 1px) 1px no-repeat,
+      linear-gradient($color, $color) var(--mark-arm) 0 / 1px calc(2 * var(--mark-arm) + 1px) no-repeat,
+      linear-gradient($color, $color) 100% var(--mark-arm) / calc(2 * var(--mark-arm) + 1px) 1px no-repeat,
+      linear-gradient($color, $color) calc(100% - var(--mark-arm)) 0 / 1px calc(2 * var(--mark-arm) + 1px) no-repeat,
+      linear-gradient($color, $color) 0 calc(100% - var(--mark-arm)) / calc(2 * var(--mark-arm) + 1px) 1px no-repeat,
+      linear-gradient($color, $color) var(--mark-arm) 100% / 1px calc(2 * var(--mark-arm) + 1px) no-repeat,
+      linear-gradient($color, $color) 100% calc(100% - var(--mark-arm)) / calc(2 * var(--mark-arm) + 1px) 1px no-repeat,
+      linear-gradient($color, $color) calc(100% - var(--mark-arm)) 100% / 1px calc(2 * var(--mark-arm) + 1px) no-repeat;
+  }
+
+  // The bottom rule runs cross-centre to cross-centre, on the crosses' own line.
+  @if $rule-bottom {
+    &::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 1px;
+      background: $color;
+      pointer-events: none;
+    }
+  }
+}
+
+// Mono caps label: dates, credits, figure labels. Data, never decoration.
+@mixin label {
+  font-family: var(--mono);
+  font-size: var(--text-label);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+}
+
+// Tracked caps in the grotesque: navigation and buttons.
+@mixin caps {
+  font-family: var(--face);
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.site-shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+// ---------------------------------------------------------------------------
+// Skip link
+// ---------------------------------------------------------------------------
+.skip-link {
+  @include caps;
+  position: absolute;
+  z-index: 10;
+  top: .75rem;
+  left: var(--gutter);
+  padding: .875rem 1.25rem;
+  background: var(--ink);
+  color: var(--stock);
+  text-decoration: none;
+
+  &:not(:focus) {
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// The bar
+// ---------------------------------------------------------------------------
+.site-header {
+  z-index: 5;
+  border-bottom: 1px solid var(--hairline);
+  background: var(--stock);
+
+  @media (min-width: 60rem) {
+    position: sticky;
+    top: 0;
+  }
+}
+
+.header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem 2rem;
+  min-height: var(--bar-height);
+  padding-block: .75rem;
+
+  @media (min-width: 60rem) {
+    padding-block: 0;
+  }
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+  min-height: 2.75rem;
+  font-size: 1.1875rem;
+  font-weight: 500;
+  letter-spacing: -.01em;
+  text-decoration: none;
+
+  img {
+    width: 2.125rem;
+    height: 2.125rem;
+  }
+}
+
+.site-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.75rem;
+
+  @media (max-width: 59.99rem) {
+    width: 100%;
+    gap: 0 1.25rem;
+  }
+
+  a {
+    @include caps;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+
+    // The current page is marked by a dot, as on a plate index.
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: .3rem;
+      left: 50%;
+      width: 5px;
+      height: 5px;
+      margin-left: -2.5px;
+      border-radius: 50%;
+      background: var(--ink);
+      opacity: 0;
+      transform: translateY(3px);
+      transition: opacity .2s ease, transform .4s var(--ease-out);
+    }
+
+    &:hover {
+      color: var(--ink);
+
+      &::after {
+        opacity: .35;
+        transform: none;
+      }
+    }
+
+    &[aria-current="page"] {
+      color: var(--ink);
+
+      &::after {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Buttons: square, ink. Primary is filled, secondary is a 1px frame.
+// ---------------------------------------------------------------------------
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.action-link {
+  @include caps;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  min-height: 3.25rem;
+  padding: .75rem 1.5rem;
+  border: 1px solid var(--ink);
+  text-decoration: none;
+  transition: background-color .1s ease, color .1s ease;
+
+  // The arrow glyph in the markup stays in the source but is drawn here.
+  span[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+.action-primary::after {
+  content: "";
+  flex: none;
+  width: 1.25rem;
+  height: .625rem;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 10'%3E%3Cpath d='M0 5h18.5M14.5 1l4 4-4 4' fill='none' stroke='black' stroke-width='1.2'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 10'%3E%3Cpath d='M0 5h18.5M14.5 1l4 4-4 4' fill='none' stroke='black' stroke-width='1.2'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform .4s var(--ease-out);
+}
+
+.action-primary:hover::after {
+  transform: translateX(4px);
+}
+
+.action-primary {
+  background: var(--ink);
+  color: var(--stock);
+
+  &:hover {
+    background: var(--stock);
+    color: var(--ink);
+  }
+}
+
+.action-secondary {
+  background: transparent;
+  color: var(--ink);
+
+  &:hover {
+    background: var(--ink);
+    color: var(--stock);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Plate and stamp
+// ---------------------------------------------------------------------------
+.plate {
+  @include registration-marks;
+  margin: 0;
+  background: var(--stock-cool);
+}
+
+.stamp {
+  position: absolute;
+  width: 8.5rem;
+  height: 8.5rem;
+  border-radius: 50%;
+  background: var(--seal);
+  color: var(--ink);
+  transition: transform .6s var(--ease-out);
+
+  svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .stamp-ring {
+    transform-origin: 50% 50%;
+    transition: transform 1.6s var(--ease-out);
+  }
+
+  text {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    fill: currentColor;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Footer
+// ---------------------------------------------------------------------------
+.site-footer {
+  margin-top: auto;
+  border-top: 1px solid var(--hairline);
+  font-size: var(--text-small);
+  color: var(--ink-soft);
+}
+
+.footer-row {
+  display: grid;
+  gap: 1.5rem 2rem;
+  padding-block: 2.5rem 3rem;
+
+  @media (min-width: 48rem) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+
+  p {
+    max-width: 44ch;
+    margin-top: 1rem;
+  }
+
+  .site-brand {
+    color: var(--ink);
+  }
+}
+
+.u-email {
+  color: var(--ink);
+}

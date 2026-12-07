@@ -2,6 +2,9 @@
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
 
+// MABS site stylesheet. Tokens first; every colour and size lives there.
 @import
-  "minima/skins/{{ site.minima.skin | default: 'classic' }}",
-  "minima/initialize";
+  "mabs/tokens",
+  "mabs/base",
+  "mabs/components",
+  "mabs/pages";

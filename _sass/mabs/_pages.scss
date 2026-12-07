@@ -1,0 +1,388 @@
+// MABS site — page compositions: the home cover, reading sheets, prose.
+
+// ---------------------------------------------------------------------------
+// Home: the cover sheet
+// ---------------------------------------------------------------------------
+.cover {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  row-gap: clamp(3rem, 6vw, 4.5rem);
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+.cover-text {
+  position: relative;
+  grid-column: 1 / -1;
+  align-self: end;
+
+  @media (min-width: 60rem) {
+    grid-column: 1 / 8;
+  }
+
+  h1 {
+    font-size: var(--text-display);
+    line-height: .92;
+    letter-spacing: -.035em;
+  }
+}
+
+.cover-subtitle {
+  max-width: 25ch;
+  margin: 1.5rem 0 2.5rem;
+  font-size: clamp(1.375rem, 2.4vw, 1.875rem);
+  line-height: 1.2;
+  letter-spacing: -.01em;
+  text-wrap: balance;
+}
+
+// The dot matrix fills the void beside the buttons.
+.dot-field {
+  display: none;
+
+  @media (min-width: 72rem) {
+    display: block;
+    position: absolute;
+    right: 5.5rem;
+    bottom: 0;
+    width: 7.5rem;
+    height: 6.75rem;
+    background: radial-gradient(circle, var(--hairline-strong) 1px, transparent 1.4px) 0 0 / 15px 15px;
+  }
+}
+
+.cover-plate {
+  grid-column: 1 / -1;
+  order: 1;               // below 60rem the facts come before the figure
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  min-height: 16rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+
+  @media (min-width: 60rem) {
+    grid-column: 8 / -1;
+    order: 0;
+    min-height: 26rem;
+  }
+
+  > img {
+    width: 100%;
+    height: auto;
+    max-width: 32rem;
+  }
+
+  .stamp {
+    left: -1rem;
+    bottom: -2rem;
+    width: 6.75rem;
+    height: 6.75rem;
+
+    @media (min-width: 60rem) {
+      left: -4.25rem;
+      bottom: -3.5rem;
+      width: 8.5rem;
+      height: 8.5rem;
+    }
+  }
+
+  &:hover .stamp {
+    transform: translateY(-4px);
+
+    .stamp-ring {
+      transform: rotate(-30deg);
+    }
+  }
+}
+
+// The credits row: date, venue, deadline, co-location.
+.credits {
+  grid-column: 1 / -1;
+  display: grid;
+  border-top: 1px solid var(--ink);
+
+  @media (min-width: 36rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 60rem) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  > div {
+    padding: 1.125rem 0 1.25rem;
+    border-bottom: 1px solid var(--hairline);
+
+    @media (min-width: 36rem) {
+      padding-right: 1.5rem;
+
+      &:nth-child(2n) {
+        padding-left: 1.5rem;
+        border-left: 1px solid var(--hairline);
+      }
+    }
+
+    @media (min-width: 60rem) {
+      border-bottom: 0;
+
+      & + div {
+        padding-left: 1.5rem;
+        border-left: 1px solid var(--hairline);
+      }
+    }
+  }
+
+  dt {
+    @include label;
+    color: var(--ink-soft);
+  }
+
+  dd {
+    margin-top: .5rem;
+    font-size: 1.3125rem;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  // The deadline is the fact authors come for: one step up.
+  .credit-deadline {
+    dt {
+      color: var(--ink);
+    }
+
+    dd {
+      font-size: 1.75rem;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Home: overview (about + important dates)
+// ---------------------------------------------------------------------------
+.overview {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  row-gap: 3.5rem;
+  padding-block: clamp(3.5rem, 7vw, 6rem) clamp(3.5rem, 7vw, 6rem);
+
+  > .prose {
+    grid-column: 1 / -1;
+
+    @media (min-width: 60rem) {
+      grid-column: 1 / 8;
+    }
+  }
+}
+
+.dates {
+  grid-column: 1 / -1;
+  order: -1;
+
+  @media (min-width: 60rem) {
+    grid-column: 9 / -1;
+    order: 0;
+    position: sticky;
+    top: calc(var(--bar-height) + 2rem);
+    align-self: start;
+  }
+
+}
+
+// Home overview heads share one step and one ink rule, tops level.
+.overview h2 {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--ink);
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+
+.overview .prose h2 + * {
+  margin-top: 1.25rem;
+}
+
+.date-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 1rem;
+    padding-block: .875rem;
+    border-bottom: 1px solid var(--hairline);
+    font-size: var(--text-small);
+    line-height: 1.45;
+  }
+}
+
+.date-list .is-deadline {
+  border-bottom-color: var(--ink);
+  font-size: var(--text-body);
+  font-weight: 500;
+}
+
+.date-label {
+  padding-top: .1rem;
+  font-family: var(--mono);
+  font-size: .8125rem;
+  letter-spacing: .02em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+// ---------------------------------------------------------------------------
+// Reading sheets (every page using the `page` layout, and the 404)
+// ---------------------------------------------------------------------------
+.sheet {
+  padding-bottom: clamp(3.5rem, 7vw, 6rem);
+}
+
+.sheet-header {
+  @include registration-marks(var(--ink), true);
+  margin-top: clamp(2.25rem, 5vw, 4rem);
+  padding-block: clamp(2rem, 5vw, 3.5rem) clamp(1.5rem, 3.5vw, 2.5rem);
+
+  h1 {
+    max-width: 18ch;
+    font-size: var(--text-title);
+    line-height: 1;
+    letter-spacing: -.03em;
+  }
+}
+
+.sheet-body {
+  padding-top: clamp(2rem, 4vw, 3rem);
+
+  // Wide screens: section heads hang in the margin column, text runs in a
+  // single measured column beside them.
+  @media (min-width: 64rem) {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 65ch);
+    column-gap: clamp(2.5rem, 5vw, 5rem);
+    align-items: start;
+
+    > * {
+      grid-column: 2;
+    }
+
+    &.prose > h2,
+    &.prose > h2 + * {
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--hairline);
+    }
+
+    &.prose > h2 {
+      grid-column: 1;
+      grid-row: span 2;     // a two-line head never pushes its section's second block down
+      margin-bottom: 0;
+      font-size: 1.75rem;
+      line-height: 1.15;
+    }
+
+    // Beats `.prose h2 + *`, so a section's first line sits level with its head.
+    &.prose > h2 + * {
+      margin-top: 3rem;
+    }
+
+    > :first-child,
+    &.prose > h2:first-child + * {
+      margin-top: 0;
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Prose: the calm reading column
+// ---------------------------------------------------------------------------
+.prose {
+  max-width: 65ch;
+
+  > * + * {
+    margin-top: 1.1em;
+  }
+
+  h2 {
+    margin-top: 3rem;
+    font-size: var(--text-h2);
+    line-height: 1.15;
+
+    + * {
+      margin-top: 1rem;
+    }
+  }
+
+  h3 {
+    margin-top: 2.25rem;
+    font-size: 1.25rem;
+    line-height: 1.25;
+  }
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  // Lists are marked with the registration cross.
+  ul {
+    padding-left: 1.5rem;
+    list-style: none;
+  }
+
+  ul > li {
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: .55em;
+      left: -1.375rem;
+      width: 9px;
+      height: 9px;
+      background:
+        linear-gradient(var(--hairline-strong), var(--hairline-strong)) 50% 50% / 100% 1px no-repeat,
+        linear-gradient(var(--hairline-strong), var(--hairline-strong)) 50% 50% / 1px 100% no-repeat;
+    }
+  }
+
+  ol {
+    padding-left: 1.5rem;
+  }
+
+  li + li {
+    margin-top: .45em;
+  }
+
+  li > ul {
+    margin-top: .45em;
+  }
+
+  .action-row {
+    margin-block: 2rem;
+  }
+}
+
+.sheet-body.prose {
+  max-width: none;
+
+  @media (max-width: 63.99rem) {
+    max-width: 65ch;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 404
+// ---------------------------------------------------------------------------
+.not-found {
+  .sheet-header h1 {
+    font-size: var(--text-display);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sheet-body {
+    display: block;
+  }
+}
